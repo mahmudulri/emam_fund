@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "903074632870",
+    "project_id": "emamfundbd",
+    "storage_bucket": "emamfundbd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:903074632870:android:8f8a2dccee9a204d779067",
+        "android_client_info": {
+          "package_name": "com.example.emam_fund"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCypgzn4l3pvfP4ZYDlggSk8UEd1JKlhtw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
